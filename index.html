@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quotely — Privacy Policy</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6e6e6; background: #15171a; }
+      code { background: #2a2d31; }
+      a { color: #7db4ff; }
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid rgba(128,128,128,0.25); padding-bottom: 0.3rem; }
+    .updated { color: #888; font-size: 0.9rem; margin-top: 0; }
+    code { background: #f0f0f0; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.4rem 0; }
+    strong { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Quotely — Privacy Policy</h1>
+  <p class="updated">Last updated: June 3, 2026</p>
+
+  <p>Quotely is a Chrome extension that replaces your new-tab page with an interactive
+  canvas of your own reading highlights. It is designed to be fully local and private.</p>
+
+  <h2>What data Quotely handles</h2>
+  <ul>
+    <li><strong>Reading highlights</strong> you import from your signed-in Kindle (read.amazon.com) and Kobo (kobo.com) accounts.</li>
+    <li><strong>Text you save</strong> using the &ldquo;Save highlight to Quotely&rdquo; right-click menu on web pages.</li>
+    <li><strong>Quotes you add</strong> manually inside the extension.</li>
+    <li><strong>Your preferences</strong>, such as text size and display settings.</li>
+  </ul>
+
+  <h2>Where your data goes</h2>
+  <p>All of it stays on your device. Your highlights, quotes, the AI embeddings Quotely
+  computes from them, and your preferences are stored locally in your browser
+  (<code>chrome.storage.local</code> and <code>localStorage</code>). The on-device AI model
+  that finds connections between your quotes runs entirely in your browser.</p>
+
+  <p><strong>The Quotely extension does not send any of your data to the developer or to any
+  third party.</strong> It contains no analytics, no tracking, and no remote servers of its
+  own. The only network requests it makes are to Amazon and Kobo — and only when you start a
+  sync — to fetch your own highlights using your existing browser session.</p>
+
+  <h2>Permissions and why Quotely needs them</h2>
+  <ul>
+    <li><strong>Access to read.amazon.com and kobo.com</strong> — to fetch your own Kindle and Kobo highlights when you start a sync.</li>
+    <li><strong>storage</strong> — to save your highlights, AI embeddings, and preferences locally so they persist between sessions.</li>
+    <li><strong>offscreen</strong> — to perform highlight syncs invisibly in the background, without opening a new tab or window.</li>
+    <li><strong>system.memory</strong> — to adapt how much it processes at once so it runs smoothly on lower-end devices. No memory data is collected or transmitted.</li>
+    <li><strong>contextMenus</strong> — to add the &ldquo;Save highlight to Quotely&rdquo; option to the right-click menu when you select text.</li>
+    <li><strong>alarms</strong> — to periodically check your accounts for new highlights in the background so your canvas stays up to date.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>You can remove your data at any time by clearing it from within the extension, or by
+  uninstalling Quotely — uninstalling deletes everything Quotely has stored on your device.</p>
+</body>
+</html>
