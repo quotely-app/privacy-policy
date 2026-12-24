@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All The Way Down — Privacy Policy</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6e6e6; background: #15171a; }
+      code { background: #2a2d31; }
+      a { color: #7db4ff; }
+    }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid rgba(128,128,128,0.25); padding-bottom: 0.3rem; }
+    .updated { color: #888; font-size: 0.9rem; margin-top: 0; }
+    code { background: #f0f0f0; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+    ul { padding-left: 1.25rem; }
+    li { margin: 0.4rem 0; }
+    strong { font-weight: 600; }
+    h3 { font-size: 1.05rem; margin-top: 1.5rem; }
+  </style>
+</head>
+<body>
+  <h1>All The Way Down — Privacy Policy</h1>
+  <p class="updated">Last updated: December 23, 2026</p>
+  <p>All The Way Down is an extension for Chrome, Edge, Firefox and Safari that fills your new-tab page with highlights from what you read and listen to.</p>
+  <ul>
+    <li><strong>Your highlights are kept on your device,</strong> in your browser's storage. The AI that finds connections between them runs there too.</li>
+    <li><strong>Your data leaves your device only in the cases listed here.</strong> One of them, looking up book covers, is on from the start, and you can turn it off. The others wait until you use them.</li>
+    <li><strong>There are no ads, and your data is never sold.</strong> The extension has no analytics. Sync and sharing, if you use them, run on All The Way Down's servers, which count the calls they get (see The servers below).</li>
+  </ul>
+
+  <h2>What is kept on your device</h2>
+  <ul>
+    <li><strong>Your highlights and notes,</strong> with each one's title, author and source. They come from Kindle, Kobo, Apple Books, other reading apps you connect, files you add, web pages and podcasts you save from, friends who send you quotes, and what you type.</li>
+    <li><strong>What you make with them:</strong> tags, stars, boards, flashcards, settings and backups.</li>
+    <li><strong>Keys and tokens you paste</strong> for other services. Each is sent only to the service it belongs to.</li>
+    <li><strong>The email addresses you share with.</strong></li>
+    <li><strong>Your location,</strong> only if you choose "Use my exact location". It is rounded to about 10 km, used to work out sunrise and sunset, and never sent.</li>
+  </ul>
+
+  <h2>When your data leaves your device</h2>
+  <ul>
+    <li><strong>Book covers and author pictures:</strong> each book's title and author go to Open Library. The covers come from there and from the Internet Archive. For an author's picture, the author's name and up to three of your titles by them go to Open Library, and the author's public ID to Wikidata and Wikimedia Commons. "Find book covers online" turns all of this off. Firefox asks you first.</li>
+    <li><strong>Kindle and Kobo:</strong> when you start a sync, All The Way Down asks Amazon or Kobo for your highlights, using the sign-in in your browser. After that it checks for new ones while the browser is open, unless you turn that off. In Safari it asks only when you do.</li>
+    <li><strong>Other reading apps:</strong> when you import from Readwise, Hypothesis, Goodreads, Instapaper, O'Reilly, Everand, Raindrop.io, Glasp, Zotero or Libby, it asks that app for your highlights, using your sign-in or the token you gave it. It checks again by itself only if you turn that on.</li>
+    <li><strong>Popular quotes:</strong> when you open "Popular" on a book, its title and author go to Goodreads.</li>
+    <li><strong>Podcasts:</strong> when you paste a link to an episode, it looks the episode up with Apple and, for their own links, Pocket Casts or Spotify. Then it reads the show's feed, transcript or a short stretch of audio from the publisher. The audio is turned into words on your device and never stored.</li>
+    <li><strong>Google Drive,</strong> if you connect it: a backup of your boards and display settings, never your AI keys. All The Way Down can see only the files it creates.</li>
+    <li><strong>Notion,</strong> if you connect it: the quotes on one board, with their details, notes, stars and tags, and later changes until you turn that off.</li>
+    <li><strong>Asking an AI about your quotes:</strong> your question and the quotes go to the AI you pick. Companies and chatbots get your notes only if you turn that on.
+      <ul>
+        <li>An AI in your browser, or an AI app on your computer such as Ollama: All The Way Down sends them no further than that.</li>
+        <li>Your own account with OpenRouter, Anthropic, OpenAI, Google Gemini, Groq, Mistral, xAI or DeepSeek: they go straight from your browser to that company.</li>
+        <li>ChatGPT, Claude or Gemini in a new tab: they go to that chatbot.</li>
+      </ul></li>
+    <li><strong>AI apps that search your highlights:</strong> if you connect Claude, ChatGPT, Gemini, Groq or Grok on your computer (under Settings → AI), that app can read your backup file, notes included. What it finds goes to the company behind it.</li>
+    <li><strong>Sharing a quote, or inviting a friend:</strong> WhatsApp, Messages, Google Messages, Gmail or a chatbot opens with the text filled in, and you send it yourself.</li>
+    <li><strong>Sending quotes to friends, sync and the daily review email:</strong> each has a section below.</li>
+    <li><strong>Downloads:</strong> the speech model for podcasts comes from Hugging Face the first time you need it. In Firefox, so does the AI model that finds connections. Nothing of yours is sent.</li>
+  </ul>
+  <p>Each of these companies handles what it gets under its own privacy policy and, like any website, sees your network address.</p>
+
+  <h2>Sharing with friends</h2>
+  <p>Optional. You sign in with Google, and the sharing server keeps your Google account ID, your name, a one-way hash of your email address (not the address itself), a public key, and what it needs to recognize your browser and tell it that something has arrived. In Chrome that signal goes through Google's push service, and it is empty.</p>
+  <ul>
+    <li><strong>Quotes you send</strong> are encrypted in your browser, with your name and email address, so that only your friend can open them. The server knows who sent one to whom, not what it says. It deletes each one once it's received, or after 60 days.</li>
+    <li><strong>Shared boards are not encrypted.</strong> The server can read a board's name and its quotes: the text, book, author, location, link and any note that came with them, and the email address of whoever added each. It also keeps a one-way hash of each member's email address. Your own notes, stars and archive stay private to you.</li>
+  </ul>
+
+  <h2>Syncing your devices</h2>
+  <p>Optional, and off until you turn it on.</p>
+  <ul>
+    <li><strong>Your library is encrypted on your device first,</strong> with a key that only your devices hold. The sync service can't read it, and neither can All The Way Down's developer. The one exception is the daily review email, below.</li>
+    <li><strong>What the service can see:</strong> how many quotes, books, boards, settings and flashcards you have, how many quotes are starred, archived, deleted, tagged or have a note, and when each item changed and how large it is.</li>
+    <li><strong>Signing in:</strong> with Google, Apple, a code sent to your email address, or a passkey. The service keeps your Google or Apple account ID and a one-way hash of your email address. It erases the address itself a day after the last code at the latest, unless the daily review needs it. Codes are mailed by Resend (resend.com), which receives your address. For a passkey, the service keeps an ID, public keys, and a copy of your library's key that only the passkey opens. The sign-in page sets one cookie, for ten minutes at most, to finish the sign-in.</li>
+    <li><strong>Your devices:</strong> for each one, the service keeps its name (such as "Chrome on Mac"), when it was added and last synced, a public key, and what it needs to recognize it.</li>
+    <li><strong>Your recovery key</strong> opens your library if you lose every device. It is never sent to the service. If you agree, your browser keeps a copy in its synced storage, which Google, Microsoft or Mozilla holds. Someone who got into that account and into your sign-in could then open your library.</li>
+    <li><strong>Earlier versions</strong> of what you change are kept, encrypted, for 30 days. Emptying the Trash erases those quotes from the service, earlier versions included.</li>
+  </ul>
+
+  <h2>The daily review email</h2>
+  <p>Optional, and it needs sync. It emails you six of your quotes on the days you choose.</p>
+  <ul>
+    <li><strong>Your email address,</strong> the days, the time and your time zone are kept on the sync service, to send the review.</li>
+    <li><strong>These quotes are not encrypted.</strong> Your device leaves the quotes for up to ten reviews on the service, which can read them: the text, book, author and publication, your note, and whether it's starred or due as a flashcard. Each review's quotes are deleted once it's mailed, and all of them when you turn the review off.</li>
+    <li><strong>Resend</strong> delivers the email, so it receives your address and the review. It reports back mail that couldn't be delivered or was marked as spam.</li>
+  </ul>
+
+  <h2>The servers</h2>
+  <p>All The Way Down's developer runs the sync service and the sharing server on Cloudflare, whose servers may be outside your country. Both count the calls they get (which kind, the answer, the browser and the app's version) under random numbers for your account and device, to find faults and see how the services are used. The counts never hold words from your library, and are deleted after three months. Cloudflare keeps its own records of the calls for a few days.</p>
+
+  <h2>What your browser asks you to allow</h2>
+  <ul>
+    <li><strong>Every site:</strong> so that two small buttons can appear beside text you select. Chrome, Edge and Firefox list this when you install the extension, and the buttons are on until you turn them off. Safari asks when you turn them on. Nothing on a page is read until you press a button, a right-click item or a keyboard shortcut. Then the text or post you chose, and the page's address, title, author and publication, are saved on your device.</li>
+    <li><strong>Files on your computer,</strong> only if you allow it: to find My Clippings.txt on a Kindle you plug in, and to read Apple Books' highlights on a Mac, including those saved in your PDFs. It opens no others, except files and folders you pick yourself.</li>
+    <li><strong>Particular sites and apps,</strong> such as Readwise, a podcast's publisher or an AI app on your computer: asked for when you first use them, for what is described above.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <ul>
+    <li><strong>On your device:</strong> "Reset to clean slate" clears everything but one backup, kept so that you can undo it. Uninstalling the extension deletes everything it stored in your browser.</li>
+    <li><strong>Sync:</strong> "Delete this library everywhere", under Sync in Settings, deletes your account and everything the service keeps for it, the daily review included. What remains is a note that a random account number existed and when it was deleted, and Cloudflare's own backups for up to 30 days. Removing a passkey or a sign-in there makes the service forget it. Removing a device signs it out.</li>
+    <li><strong>The daily review email:</strong> turn it off, then choose "Take it off" to have the service forget your address.</li>
+    <li><strong>Sharing:</strong> leave a board, or delete one you made, under "People on this board". To have your sharing account and everything kept for it deleted, write to the address below.</li>
+    <li><strong>Google Drive, Notion and AI companies:</strong> disconnect them in All The Way Down, then delete what is there and take back the access or key you gave.</li>
+  </ul>
+
+  <h2>Limited use</h2>
+  <p>All The Way Down's use of your data follows the Chrome Web Store User Data Policy, including its Limited Use requirements. Its use of information it receives from Google's APIs (Google sign-in and Google Drive) follows the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+  <h2>Changes and contact</h2>
+  <p>Changes are posted here, with a new date at the top. Questions about this policy or your data go to quoterlyai@gmail.com.</p>
+</body>
+</html>
